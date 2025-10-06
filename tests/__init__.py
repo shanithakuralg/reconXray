@@ -1,0 +1,1 @@
+# CyberSec OSINT Scanner package

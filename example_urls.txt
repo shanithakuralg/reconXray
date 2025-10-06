@@ -1,0 +1,11 @@
+# Example URLs for ReconXray Scanner
+# Add your target URLs here (one per line)
+# Lines starting with # are comments
+
+# Example URLs (replace with your targets)
+https://example.com
+https://example.com/api/v1/users
+https://example.com/admin/config
+https://example.com/api/keys
+
+# Add more URLs below
